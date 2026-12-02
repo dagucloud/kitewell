@@ -3,16 +3,24 @@
     <channel>
         <title>Kitewell</title>
         <item>
+            <title>0.27.7</title>
+            <pubDate>Wed, 02 Dec 2026 16:19:06 +0000</pubDate>
+            <sparkle:version>0.27.7</sparkle:version>
+            <sparkle:shortVersionString>0.27.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/dagucloud/kitewell/releases/download/v0.27.7/Kitewell-0.27.7-amd64.tar.xz" length="72485352" type="application/octet-stream" sparkle:edSignature="eW4xlzSQHkM+ZGRD9020tueryq8fplA6h6ffm9XO+FZ+VXP8/pdehhnKCnShecgJapYZ7oQRKy7b9VD94nZeBw==" />
+            <sparkle:deltas>
+                <enclosure url="https://github.com/dagucloud/kitewell/releases/download/v0.27.7/Kitewell-0.27.7-amd64-from-0.27.5.delta" sparkle:deltaFrom="0.27.5" length="3382034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9lu5dheX4aWoD37zA9Fa0dPEMx4qvFU3w7LL7IA63dCxfvYdB0qs+6s+NBkOfSfLTq7vTW1zZ72g4Em2oyJjBA==" />
+                <enclosure url="https://github.com/dagucloud/kitewell/releases/download/v0.27.7/Kitewell-0.27.7-amd64-from-0.27.4.delta" sparkle:deltaFrom="0.27.4" length="5278478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bzuVNr+pcmG279JEY2s6qO0TbS6TTkbR01aApbgzdXrryGghH89OuUqrxMJEbUs9G4X+Ms2HVQh6HQwO8ihfCA==" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.27.5</title>
             <pubDate>Wed, 18 Nov 2026 00:57:33 +0000</pubDate>
             <sparkle:version>0.27.5</sparkle:version>
             <sparkle:shortVersionString>0.27.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/dagucloud/kitewell/releases/download/v0.27.5/Kitewell-0.27.5-amd64.tar.xz" length="72418992" type="application/octet-stream" sparkle:edSignature="uFgVJVT9AzOYYq7okzeUQBiACTJqTHjDYy4fOqC4bOWem0pKGQiXEYf5kgFe67J4yajMGD4IBA4oVikc+fMfCw==" />
-            <sparkle:deltas>
-                <enclosure url="https://github.com/dagucloud/kitewell/releases/download/v0.27.5/Kitewell-0.27.5-amd64-from-0.27.4.delta" sparkle:deltaFrom="0.27.4" length="4687366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sTgw8sR7tHhhOT7ZbJzcdUQ0xzcw20Sh7mtSX6oubIIMlk8Sajew7z9twHYye7t79BH8rJBTP1fd6ITJ2eyHBw==" />
-                <enclosure url="https://github.com/dagucloud/kitewell/releases/download/v0.27.5/Kitewell-0.27.5-amd64-from-0.27.2.delta" sparkle:deltaFrom="0.27.2" length="4751114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zB26Y+ThD0iitcqEzT6ytr8uQoGemhuNcihCY/xlnZizPrf4gzzhK/pFRzoerj/eikI9fdvic3/+X8xxeT5VDA==" />
-            </sparkle:deltas>
         </item>
         <item>
             <title>0.27.4</title>
@@ -21,14 +29,6 @@
             <sparkle:shortVersionString>0.27.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/dagucloud/kitewell/releases/download/v0.27.4/Kitewell-0.27.4-amd64.tar.xz" length="71181436" type="application/octet-stream" sparkle:edSignature="NXK/K5jnq/LmG2gLcStffLZN2HgoiiKJ0qhp8KIpcXl6CoaxfmfInHgByGW2tnbEC6p3pCx6wOHPziDsjjewCA==" />
-        </item>
-        <item>
-            <title>0.27.2</title>
-            <pubDate>Tue, 17 Nov 2026 08:00:43 +0000</pubDate>
-            <sparkle:version>0.27.2</sparkle:version>
-            <sparkle:shortVersionString>0.27.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/dagucloud/kitewell/releases/download/v0.27.2/Kitewell-0.27.2-amd64.tar.xz" length="71097804" type="application/octet-stream" sparkle:edSignature="jRKa9V2ImMFyFvUzyKplkP34COxgd/DOySbzUMhLrtfgUIu1qbn39lAXfo9jLfwynE9hfO5NJGTxKMDQEKeUDA==" />
         </item>
     </channel>
 </rss>

@@ -1,19 +1,19 @@
 {
-  "version": "0.27.5",
-  "published": "2026-11-18T00:57:33Z",
+  "version": "0.27.7",
+  "published": "2026-12-02T16:19:06Z",
   "rollout": {
-    "start": "2026-11-18T00:57:33Z",
+    "start": "2026-12-02T16:19:06Z",
     "hours": 48,
     "paused": false
   },
   "downloads": {
     "darwin-arm64": {
-      "url": "https://github.com/dagucloud/kitewell/releases/download/v0.27.5/Kitewell-0.27.5-arm64.pkg",
-      "sha256": "3fe038cb6b0aa17d5bc75e608b3456034570459e285441c621c077637ad99f21"
+      "url": "https://github.com/dagucloud/kitewell/releases/download/v0.27.7/Kitewell-0.27.7-arm64.pkg",
+      "sha256": "c872df2ca292c6e387738bd401a60cdfd60b4894c628d2a4f3db3976784227f9"
     },
     "darwin-amd64": {
-      "url": "https://github.com/dagucloud/kitewell/releases/download/v0.27.5/Kitewell-0.27.5-amd64.pkg",
-      "sha256": "585e96ca1c11bb56bd6b12d9998327f938896560cf28bd6e7ef51fcf49923a9c"
+      "url": "https://github.com/dagucloud/kitewell/releases/download/v0.27.7/Kitewell-0.27.7-amd64.pkg",
+      "sha256": "ca7a89b42129eb18f6e77fb7af2a10b34c88303866ac41247e27f15c19a67c8e"
     }
   }
 }
