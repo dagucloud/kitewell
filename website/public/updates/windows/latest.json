@@ -1,15 +1,15 @@
 {
-  "version": "0.27.6",
-  "published": "2026-11-28T08:02:45Z",
+  "version": "0.27.7",
+  "published": "2026-12-03T08:20:58Z",
   "rollout": {
-    "start": "2026-11-28T08:02:45Z",
+    "start": "2026-12-03T08:20:58Z",
     "hours": 48,
     "paused": false
   },
   "downloads": {
     "windows-amd64": {
-      "url": "https://github.com/dagucloud/kitewell/releases/download/v0.27.6/Kitewell-0.27.6-win-x64-Setup.exe",
-      "sha256": "2b7640dc951a48fe8c922713996d9d398aa90e3b0d61552cc394aa7156921e77"
+      "url": "https://github.com/dagucloud/kitewell/releases/download/v0.27.7/Kitewell-0.27.7-win-x64-Setup.exe",
+      "sha256": "07334bd8b0d8e0420b4bfb7dfa6a4d10509e1cf05ee19df7dd77aae80a97c4e6"
     }
   }
 }
