@@ -9,13 +9,15 @@
   </a>
 </p>
 
-<h1 align="center">AI builds your flows and fixes them.<br>RPA that gets smarter on its own.</h1>
+<h1 align="center">A thousand entries a day,<br>fast and cheap with AI.</h1>
 
 <p align="center">
-  Describe the job, and AI builds the automation in a browser you can watch,
-  then fixes it when the site changes. Desktop apps, Excel, email, and coding
-  agents like Claude Code run the same way: on a schedule or a webhook, with
-  your OK where it matters. Follow it from your phone, wherever you are.
+  Describe a chore, and AI works your browser and desktop apps the way a
+  person would, then saves the steps as a workflow. The learned steps repeat
+  without AI working out every click, so a thousand entries stay fast and
+  cheap. Every run is recorded, a failure sends you an alert, and important
+  steps wait for your approval. Runs start on a schedule or a webhook, and you
+  can follow them from your phone.
 </p>
 
 <p align="center">
