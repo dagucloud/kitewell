@@ -6,7 +6,7 @@
 const englishCut = {
   name: "kitewell-launch",
   seconds: 62,
-  uploaded: "2026-11-09",
+  uploaded: "2026-12-07",
   tracks: [
     ["captions", "en", "English"],
     ["subtitles", "ja", "日本語"],
@@ -30,8 +30,8 @@ export const film = {
         "A recorded script replays the same chores with a robot's pointer. On a held chord it stops, and a specialist writes each step by hand. The supplier redesigns its sign-in page; the robot clicks where the button used to be, the step fails with \"Element not found\", and the specialist comes back to fix it.",
       ],
       [
-        "Now, AI builds it.",
-        "The three places, checked off, above the headline: AI builds your flows and fixes them. RPA that gets smarter on its own.",
+        "Now AI does it, fast and cheap.",
+        "The three places, checked off, above the headline: A thousand entries a day, fast and cheap with AI.",
       ],
       [
         "Describe the job, and Kitewell lays out every step for you to check.",
@@ -70,7 +70,7 @@ export const film = {
   ja: {
     name: "kitewell-launch-ja",
     seconds: 62,
-    uploaded: "2026-11-09",
+    uploaded: "2026-12-07",
     tracks: [
       ["captions", "ja", "日本語"],
       ["subtitles", "en", "English"],
@@ -89,8 +89,8 @@ export const film = {
         "記録したシナリオが、ロボットのポインターで同じ雑務を再生します。和音が止まると、担当者が手順を一つずつ手で書き込みます。仕入れ先がログイン画面を作り直すと、ロボットはボタンがあった場所をクリックし、「要素が見つかりません」で止まり、担当者がまた直しに来ます。",
       ],
       [
-        "いまは、AI がつくる。",
-        "チェックの付いた 3 つの場所の下に、見出しが現れます。AI がフローをつくる、なおす。自動的に賢くなる RPA。",
+        "いまは、AI が速く安く。",
+        "チェックの付いた 3 つの場所の下に、見出しが現れます。毎日 1,000 件の作業も、AI が速く安くこなす。",
       ],
       [
         "伝えるだけで、Kitewell が手順を並べて見せます。",
@@ -142,8 +142,8 @@ export const film = {
         "一段录制好的脚本用机器人的指针重放同样的杂务。在一个延长的和弦中它停了下来，一位专员手工逐个写出每个步骤。供应商改版了登录页面；机器人点击按钮原来所在的位置，步骤以“找不到元素”失败，专员又回来修复。",
       ],
       [
-        "现在，由 AI 来搭建。",
-        "打上勾的三个地方下方出现标题：AI 搭建流程，也修复流程。自动变聪明的 RPA。",
+        "现在，AI 来做，又快又省。",
+        "打上勾的三个地方下方出现标题：每天 1,000 条录入，交给 AI 又快又省。",
       ],
       [
         "说出要做的工作，Kitewell 会把每个步骤列出来给你检查。",
@@ -195,8 +195,8 @@ export const film = {
         "녹화된 스크립트가 로봇의 포인터로 같은 잡무를 재생합니다. 길게 이어지는 화음에서 멈추고, 전문 담당자가 단계를 하나하나 손으로 작성합니다. 공급업체가 로그인 페이지를 새로 디자인하자, 로봇은 버튼이 있던 자리를 클릭하고, 단계는 “요소를 찾을 수 없음”으로 실패하며, 담당자가 다시 고치러 옵니다.",
       ],
       [
-        "이제는 AI가 만듭니다.",
-        "체크 표시가 된 세 곳 아래에 제목이 나타납니다. AI가 플로를 만들고, 고칩니다. 스스로 똑똑해지는 RPA.",
+        "이제는 AI가 빠르고 저렴하게 해냅니다.",
+        "체크 표시가 된 세 곳 아래에 제목이 나타납니다. 하루 1,000건의 입력도 AI가 빠르고 저렴하게 처리합니다.",
       ],
       [
         "할 일을 말하면, Kitewell이 확인할 수 있도록 모든 단계를 펼쳐 보여 줍니다.",
@@ -248,8 +248,8 @@ export const film = {
         "Un script enregistré rejoue les mêmes corvées avec le pointeur d’un robot. Sur un accord tenu, il s’arrête, et un spécialiste écrit chaque étape à la main. Le fournisseur refait sa page de connexion ; le robot clique là où se trouvait le bouton, l’étape échoue avec « Élément introuvable », et le spécialiste revient la réparer.",
       ],
       [
-        "Désormais, c’est l’IA qui la construit.",
-        "Les trois endroits, cochés, au-dessus du titre : L’IA crée vos flux et les répare. Le RPA qui s’améliore tout seul.",
+        "Désormais, l’IA s’en charge, vite et à moindre coût.",
+        "Les trois endroits, cochés, au-dessus du titre : Mille saisies par jour, rapides et peu coûteuses avec l’IA.",
       ],
       [
         "Décrivez la tâche, et Kitewell détaille chaque étape pour que vous la vérifiiez.",
@@ -301,8 +301,8 @@ export const film = {
         "Ein aufgezeichnetes Skript spielt dieselben Aufgaben mit dem Zeiger eines Roboters ab. Bei einem gehaltenen Akkord hält es an, und ein Spezialist schreibt jeden Schritt von Hand. Der Lieferant gestaltet seine Anmeldeseite neu; der Roboter klickt dorthin, wo die Schaltfläche früher war, der Schritt schlägt mit „Element nicht gefunden“ fehl, und der Spezialist kommt zurück, um ihn zu reparieren.",
       ],
       [
-        "Jetzt baut sie die KI.",
-        "Die drei Orte, abgehakt, über der Überschrift: Die KI baut und repariert Ihre Abläufe. RPA, das von selbst klüger wird.",
+        "Jetzt erledigt das die KI, schnell und günstig.",
+        "Die drei Orte, abgehakt, über der Überschrift: Tausend Einträge am Tag, schnell und günstig mit KI.",
       ],
       [
         "Beschreiben Sie die Aufgabe, und Kitewell legt jeden Schritt zur Prüfung vor.",
