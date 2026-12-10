@@ -31,7 +31,7 @@ goes, and the **Provider** list corrects a wrong guess.
 
 | Provider | Connects with |
 | --- | --- |
-| Gmail, Google Workspace | An app password while Google reviews Kitewell |
+| Gmail, Google Workspace | A sign-in in your browser |
 | Microsoft 365, Outlook.com | A sign-in in your browser |
 | iCloud, Yahoo, Fastmail | An app password made on the provider's site, which the dialog links to; the servers are filled in |
 | Any other mailbox | IMAP and SMTP server, port, security, user name, and password |
@@ -43,13 +43,10 @@ saved until that check passes.
 
 Per provider:
 
-- Google blocks Kitewell's browser sign-in for most accounts until it finishes
-  reviewing Kitewell's Gmail access. Its page says "This app is blocked" and
-  offers no way past. Until then the dialog starts a Gmail mailbox from an app
-  password: turn on 2-Step Verification, make an app password named Kitewell,
-  and paste it. A browser sign-in that does work has to use the address you
-  typed and tick the Gmail box. A Google Workspace administrator who restricts
-  third-party apps has to allow Kitewell under API controls.
+- A Gmail browser sign-in has to use the address you typed and tick the Gmail
+  box. A Google Workspace administrator who restricts third-party apps has to
+  allow Kitewell under API controls. An app password works too: turn on 2-Step
+  Verification, make an app password named Kitewell, and paste it.
 - A Microsoft 365 mailbox needs IMAP and Authenticated SMTP turned on, which
   an administrator does in the Microsoft 365 admin center, under the user's
   Mail, then Manage email apps. An organization that allows only approved apps
@@ -151,8 +148,6 @@ computer runs it.
 - A run is refused because a mailbox is not connected here. Open
   **Mail accounts** and choose **Connect** or **Reconnect**. The dialog says
   what the provider refused.
-- Google says "This app is blocked". Close that page, go back to Kitewell, and
-  choose **Use an app password instead**.
 - Every run finds the same emails again. The emails are never marked: add an
   **Organize emails** step inside the loop that sets **Mark** to
   **Mark read**.

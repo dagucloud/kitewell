@@ -134,14 +134,6 @@ funktioniert nicht mehr, leeren Sie sie unter
 **Projekteinstellungen → Speicher → Wiedergabe-Cache**. Siehe
 [Eine Desktop-App automatisieren](/de/docs/desktop/).
 
-## Google meldet, dass die App blockiert ist
-
-Bis Google die Prüfung des Gmail-Zugriffs von Kitewell abgeschlossen hat,
-blockiert es für die meisten Konten die Anmeldung von Kitewell im Browser, und
-die Seite bietet keinen Weg daran vorbei. Schließen Sie sie, kehren Sie zu
-Kitewell zurück und wählen Sie **Stattdessen ein App-Passwort verwenden**.
-Siehe [E-Mails automatisieren](/de/docs/email/).
-
 <a id="a-mailbox-needs-reconnecting"></a>
 
 ## Ein Postfach muss neu verbunden werden

@@ -34,7 +34,7 @@ liste **Fournisseur** permet de corriger une erreur.
 
 | Fournisseur | Mode de connexion |
 | --- | --- |
-| Gmail, Google Workspace | Un mot de passe d’application, le temps que Google examine Kitewell |
+| Gmail, Google Workspace | Une connexion dans votre navigateur |
 | Microsoft 365, Outlook.com | Une connexion dans votre navigateur |
 | iCloud, Yahoo, Fastmail | Un mot de passe d’application créé sur le site du fournisseur, vers lequel la boîte de dialogue renvoie ; les serveurs sont préremplis |
 | Toute autre boîte mail | Serveur IMAP et SMTP, port, sécurité, nom d’utilisateur et mot de passe |
@@ -47,16 +47,12 @@ n’est enregistré tant que cette vérification n’a pas réussi.
 
 Selon le fournisseur :
 
-- Google bloque la connexion de Kitewell par le navigateur pour la plupart des
-  comptes, tant qu’il n’a pas fini d’examiner l’accès de Kitewell à Gmail. Sa
-  page indique « Cette application est bloquée » et ne propose aucun moyen de
-  passer outre. D’ici là, la boîte de dialogue configure une boîte Gmail à
-  partir d’un mot de passe d’application : activez la validation en deux
-  étapes, créez un mot de passe d’application nommé Kitewell et collez-le. Une
-  connexion par le navigateur qui fonctionne doit utiliser l’adresse que vous
+- Une connexion Gmail par le navigateur doit utiliser l’adresse que vous
   avez saisie et cocher la case Gmail. Un administrateur Google Workspace qui
   restreint les applications tierces doit autoriser Kitewell dans les
-  contrôles des API.
+  contrôles des API. Un mot de passe d’application fonctionne aussi : activez
+  la validation en deux étapes, créez un mot de passe d’application nommé
+  Kitewell et collez-le.
 - Une boîte Microsoft 365 nécessite qu’IMAP et le SMTP authentifié soient
   activés, ce que fait un administrateur dans le centre d’administration
   Microsoft 365, sous Courrier pour l’utilisateur concerné, puis Gérer les
@@ -181,9 +177,6 @@ l’exécute.
   Ouvrez **Comptes de messagerie** et choisissez **Connecter** ou
   **Reconnecter**. La boîte de dialogue indique ce que le fournisseur a
   refusé.
-- Google affiche « Cette application est bloquée ». Fermez cette page, revenez
-  dans Kitewell et choisissez
-  **Utiliser plutôt un mot de passe d’application**.
 - Chaque exécution retrouve les mêmes e-mails. Ces e-mails ne sont jamais
   marqués : ajoutez dans la boucle une étape **Ranger des e-mails** dont
   **Marquer** est réglé sur **Marquer comme lu**.

@@ -139,16 +139,6 @@ fonctionne plus, videz-la sous
 **Réglages du projet → Stockage → Cache de relecture**. Voir
 [Automatiser une app de bureau](/fr/docs/desktop/).
 
-<a id="google-says-this-app-is-blocked"></a>
-
-## Google affiche « Cette appli est bloquée »
-
-Tant que Google n’a pas fini d’examiner l’accès de Kitewell à Gmail, il
-bloque la connexion de Kitewell par le navigateur pour la plupart des
-comptes, et la page n’offre aucun moyen de passer outre. Fermez-la, revenez à
-Kitewell et choisissez **Utiliser plutôt un mot de passe d’application**. Voir
-[Automatiser les e-mails](/fr/docs/email/).
-
 <a id="a-mailbox-needs-reconnecting"></a>
 
 ## Une boîte mail doit être reconnectée

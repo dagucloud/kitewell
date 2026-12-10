@@ -37,7 +37,7 @@ korrigieren Sie das über die Liste **Anbieter**.
 
 | Anbieter | Verbindung über |
 | --- | --- |
-| Gmail, Google Workspace | Ein App-Passwort, solange Google Kitewell prüft |
+| Gmail, Google Workspace | Eine Anmeldung in Ihrem Browser |
 | Microsoft 365, Outlook.com | Eine Anmeldung in Ihrem Browser |
 | iCloud, Yahoo, Fastmail | Ein App-Passwort, erstellt auf der Website des Anbieters, auf die der Dialog verlinkt; die Server sind schon eingetragen |
 | Jedes andere Postfach | IMAP- und SMTP-Server, Port, Sicherheit, Benutzername und Passwort |
@@ -50,16 +50,12 @@ erfolgreich ist, wird etwas gespeichert.
 
 Je nach Anbieter:
 
-- Google blockiert die Browser-Anmeldung von Kitewell für die meisten Konten,
-  bis Google die Prüfung des Gmail-Zugriffs von Kitewell abgeschlossen hat.
-  Die Seite meldet dann „Diese App wurde blockiert“ und bietet keinen Weg
-  daran vorbei. Bis dahin richtet der Dialog ein Gmail-Postfach mit einem
-  App-Passwort ein: Schalten Sie die Bestätigung in zwei Schritten ein,
-  erstellen Sie ein App-Passwort namens Kitewell und fügen Sie es ein. Eine
-  Browser-Anmeldung, die funktioniert, muss die eingegebene Adresse verwenden,
-  und das Kästchen für Gmail muss angehakt sein. Schränkt ein
+- Eine Gmail-Anmeldung im Browser muss die eingegebene Adresse verwenden, und
+  das Kästchen für Gmail muss angehakt sein. Schränkt ein
   Google-Workspace-Administrator Apps von Drittanbietern ein, muss er Kitewell
-  unter „API-Steuerung“ zulassen.
+  unter „API-Steuerung“ zulassen. Ein App-Passwort funktioniert ebenfalls:
+  Schalten Sie die Bestätigung in zwei Schritten ein, erstellen Sie ein
+  App-Passwort namens Kitewell und fügen Sie es ein.
 - Ein Postfach in Microsoft 365 braucht eingeschaltetes IMAP und
   authentifiziertes SMTP. Das erledigt ein Administrator im Microsoft 365 Admin
   Center, beim Benutzer unter „E-Mail“ und dann „E-Mail-Apps verwalten“. Eine
@@ -182,9 +178,6 @@ Workflow-Liste zeigt, welcher Computer ihn ausführt.
 - Eine Ausführung wird abgelehnt, weil hier kein Postfach verbunden ist.
   Öffnen Sie **E-Mail-Konten** und wählen Sie **Verbinden** oder
   **Neu verbinden**. Der Dialog sagt, was der Anbieter abgelehnt hat.
-- Google meldet „Diese App wurde blockiert“. Schließen Sie diese Seite, kehren
-  Sie zu Kitewell zurück und wählen Sie
-  **Stattdessen ein App-Passwort verwenden**.
 - Jede Ausführung findet dieselben E-Mails erneut. Die E-Mails werden nie
   markiert: Fügen Sie innerhalb der Schleife einen Schritt **E-Mails ordnen**
   hinzu, der **Markieren** auf **Als gelesen markieren** setzt.

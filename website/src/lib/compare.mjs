@@ -1308,25 +1308,6 @@ export const shortfalls = [
   },
   {
     title: {
-      en: "Gmail connects with an app password for now",
-      ja: "Gmail は当面、アプリパスワードで接続",
-      zh: "Gmail 目前通过应用专用密码连接",
-      ko: "Gmail은 당분간 앱 비밀번호로 연결",
-      fr: "Gmail se connecte pour l’instant avec un mot de passe d’application",
-      de: "Gmail verbindet sich vorerst mit einem App-Passwort",
-    },
-    text: {
-      en: "Google is still reviewing Kitewell's Gmail access, so a Gmail mailbox starts from an app password until then.",
-      ja: "Google が Kitewell の Gmail へのアクセスを審査している間は、アプリパスワードで Gmail のメールボックスを接続します。",
-      zh: "Google 仍在审核 Kitewell 对 Gmail 的访问权限，因此在审核完成前，Gmail 邮箱需通过应用专用密码接入。",
-      ko: "Google이 아직 Kitewell의 Gmail 접근을 심사하고 있으므로, 그때까지 Gmail 메일함은 앱 비밀번호로 연결합니다.",
-      fr: "Google examine encore l’accès de Kitewell à Gmail ; d’ici là, une boîte mail Gmail se connecte avec un mot de passe d’application.",
-      de: "Google prüft den Gmail-Zugriff von Kitewell noch; bis dahin wird ein Gmail-Postfach mit einem App-Passwort verbunden.",
-    },
-    href: "/docs/email/",
-  },
-  {
-    title: {
       en: "Team covers up to 25 people",
       ja: "Team で使えるのは 25 人まで",
       zh: "Team 最多支持 25 人",
